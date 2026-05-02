@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+/tmp/
+本命星盘库/
+*.png
+.env
